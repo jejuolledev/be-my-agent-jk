@@ -1,7 +1,8 @@
-FROM node:24-slim
+FROM node:24-alpine
+RUN apk upgrade --no-cache
 WORKDIR /app
 COPY package.json package-lock.json ./
-RUN npm ci --omit=dev
+RUN npm ci --omit=dev && npm cache clean --force
 COPY mcp.js server.js ./
 COPY engine ./engine
 COPY web ./web
