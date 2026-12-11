@@ -1,0 +1,23 @@
+{
+  "name": "be-my-agent-jk",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "사장님, 저 오늘 못 가요 — 알바가 빠졌을 때 대신 나올 사람을 찾아 근무표를 고쳐 주는 MCP 서버",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test test/engine.test.mjs"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/node": "^2.1.2",
+    "@modelcontextprotocol/server": "^2.4.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@modelcontextprotocol/client": "^2.4.0",
+    "playwright-core": "^1.65.2"
+  }
+}
